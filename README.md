@@ -15,7 +15,7 @@ Dynamic data transfer using URL parameters
 
 Responsive and modern UI with smooth animations
 
-Simple logout functionality
+Simple logout of a  functionality
 
 🛠️ Technologies Used
 
@@ -60,7 +60,7 @@ Better understanding of client-side data flow
 
 Backend integration with authentication
 
-Database support for booking storage
+Database is used for support for booking storage
 
 Email confirmation system
 
