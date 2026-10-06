@@ -36,11 +36,11 @@ Google Fonts (Poppins) – Clean and modern typography
 
 ⚙️ How It Works
 
-User logs in using the login page
+User logs using the login page
 
 User enters travel details (destination, date, guests)
 
-Form submits data using GET method
+Form submits the data using GET method
 
 Confirmation page dynamically displays booking details
 
