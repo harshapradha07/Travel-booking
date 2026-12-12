@@ -36,7 +36,7 @@ Google Fonts (Poppins) – Clean and modern typography
 
 ⚙️ How It Works
 
-User logs using the login page
+User logs are using the login page
 
 User enters travel details (destination, date, guests)
 
